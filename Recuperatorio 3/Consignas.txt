@@ -1,0 +1,139 @@
+Consigna
+
+Una academia de baile organiza una competencia abierta para definir a su nuevo o nueva
+representante nacional. La competencia cuenta con un jurado compuesto por 3 personas,
+cada una de las cuales puntúa a los 6 participantes que participaron.
+Está prohibido el uso de métodos de listas como append(), remove(), insert() y otros
+atajos de Python no vistos en clase.
+
+● No se permite el uso de funciones predefinidas como max(), min(), sum(). Deben
+implementarse funciones propias para dichas operaciones.
+
+● El programa debe resolverse mediante un menú de opciones, organizado en módulos
+separados:
+○ Inputs.py: funciones de validación e ingreso de datos.
+○ Funciones.py: funciones lógicas de resolución del problema.
+○ Main.py: Menú de opciones con toda la lógica del programa.
+
+● El sistema debe ser robusto: no romperse ante datos inválidos, impedir accesos
+indebidos en el menú (ej.: no permitir consultar datos antes de cargar participantes y
+jurados) y devolver valores útiles siempre que sea posible.
+
+● Se deben aplicar matrices para la carga de los notas de los jurados.
+Datos a gestionar por cada participante
+
+● Nombre y Apellido del participante. (array unidimensional, el nombre_apellido deberia
+estar en un solo string, no por separado)
+
+● Puntuación del jurado 1
+● Puntuación del jurado 2
+● Puntuación del jurado 3
+
+
+
+Opciones del menú
+
+Cargas y mostrar (30 %)
+
+1. Cargar nombre y apellido: Ingresar el nombre y apellido de cada participante (un solo
+string). Validar que el string contenga un solo espacio y que tanto el nombre como el
+apellido tengan al menos 3 caracteres.
+ejemplo de cómo debería quedar:
+lista_nombre_apellidos = [“Mariano Fernandez”,”Juan Lopez”,”Ana Perez”]
+
+2. Cargar calificaciones: Ingresar la nota (del 1 al 10) que cada jurado otorgó a cada
+participante. Validar tipo y rango de datos.
+
+3. Mostrar calificaciones: Mostrar un listado con nombre, apellido y las calificaciones de
+cada jurado, además del promedio. Aunque el nombre y apellido se guarden juntos,
+deben mostrarse por separado.
+
+Ejemplo de salida (ver en link)
+
+
+
+Filtros (50 %)
+
+Deben explicar detalladamente las funciones que hicieron para resolver cada uno de los
+siguientes filtros: Tener en cuenta la reutilización de las funciones y que cada una se centra en
+realizar UNA SOLA tarea.
+
+1. Participantes con promedio mayor a 4:: mostrar la información de los participantes
+que tuvieron una nota mayor a 4
+
+2. Participantes con promedio mayor a 8:: mostrar la información de los participantes
+que tuvieron una nota mayor a 8
+
+3. Jurado más estricto: indicar cuál fue el jurado (o jurados) con peor puntaje promedio.
+
+4. Mostrar ganador: indicar cuál fue el participante con la nota promedio más alta. En
+caso de haber más de uno mostrarlos de todas formas pero aclarar que todavía no hay
+un ganador ya que hay que desempatar.
+
+5. Buscar participante por apellido: Permitir ingresar un apellido y mostrar sus datos
+(junto sus puntuaciones en la competencia) si existe. Si no existe, mostrar mensaje de
+error. También se debe cumplir lo siguiente:
+
+● Permitir ingresar parte del apellido y mostrar coincidencias parciales.
+● Si hay varias personas con el mismo apellido, mostrarlas a todas.
+● No es necesario contemplar tildes.
+Por ejemplo yo tengo los siguientes participantes:
+● “Mariano Fernandez”
+● “Juan Gomez”
+● “Ana Gonzalez”
+Búsquedas posibles:
+● “F” → muestra Mariano Fernandez
+● “Go” → muestra Juan Gomez y Ana Gonzalez
+● “Gom” → muestra Juan Gomez
+
+
+
+Ordenamiento (20 %)
+
+Resolver el siguiente problema usando el algoritmo de ordenamiento visto en clase
+(recomiendo burbujeo). Luego de eso explicar el mismo detalladamente en el video.
+
+1. Ordenar array de números → Crear un array númerico (hardcodeado) y ordenarlo de
+mayor a menor usando el algoritmo visto en clase.
+
+2. Explicar con sus palabras el algoritmo de ordenamiento utilizado en clase y que usaron
+para resolver este punto.
+
+Responder en el video:
+○ ¿Cómo es que me permite ordenar mayor a menor el array de números?
+○ ¿Qué debería cambiar si quisiera ordenar con otro criterio (menor a mayor)?
+○ ¿Qué es un intercambio o swap?
+
+
+
+
+Condiciones para poder aprobar esta segunda parte
+● Deben usar su propia biblioteca para ingreso de datos (Inputs.py).
+● Debe existir un menú de opciones funcional.
+● Se debe implementar un módulo aparte con funciones (Funciones.py).
+● El programa no debe romperse si el usuario ingresa letras u opciones no válidas.
+● El usuario no puede acceder a ninguna opción si antes no cargó los participantes y los
+jurados.
+● Siempre que sea posible, las funciones deben devolver un valor (al menos un booleano),
+salvo aquellas que solo impriman datos.
+● En el caso del jurado más estricto o del ganador de la competencia, debe contemplarse
+la posibilidad de empates.
+● Recorrer siempre el array usando for i in range()
+● Evitar el uso de operadores ternarios, compresión de listas y excepciones y cualquier
+cosa que no hayamos visto en la primer parte de la cursada.
+● Evitar el uso de métodos de string
+
+Video defensa
+Cada estudiante deberá grabar un video de defensa de su parcial.
+En dicho video se solicita:
+● Compartir pantalla (completa) y en lo posible cámara (cuidar que la cámara no tape el
+código).
+● Mostrar el programa en funcionamiento.
+● Explicar con sus palabras cómo funcionan las funciones que resuelven los distintos
+requerimientos (no leer el código de manera literal).
+● Indicar la lógica utilizada para resolver los problemas y, cuando corresponda, explicar
+cómo se reutilizaron funciones.
+● Al explicar algún concepto como ordenamiento, pueden usar el paint, excel, etc para
+profundizar la explicación.
+● No se puede usar chat gpt en medio de la explicación, tampoco el alumno puede leer
+anotaciones, tiene que explicar qué entiende con sus palabras.
